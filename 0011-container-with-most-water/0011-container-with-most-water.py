@@ -1,10 +1,10 @@
 class Solution:
     def maxArea(self, height: list[int]) -> int:
 
-        n=len(height)
+        
 
         left=0
-        right=n-1
+        right=len(height)-1
         max_area=0
 
         while left<right:
