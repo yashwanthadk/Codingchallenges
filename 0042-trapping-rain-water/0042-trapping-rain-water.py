@@ -7,7 +7,6 @@ class Solution:
         left_max=height[left]
         right_max=height[right]
         water=0
-
         while left<right:
             if left_max<right_max:
                 left+=1
@@ -17,4 +16,5 @@ class Solution:
                 right-=1
                 right_max=max(right_max,height[right])
                 water+=right_max-height[right]
+
         return water
